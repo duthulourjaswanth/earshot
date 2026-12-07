@@ -1,3 +1,9 @@
+## About this repo
+
+Jaswanth's copy of [Leonxlnx/earshot](https://github.com/Leonxlnx/earshot), the **Hear** part of the "Claude See, Hear, Speak" set (with Claude Eyes and Chatterbox). earshot gives coding agents sound. You ask in words ("three footsteps on gravel") and it renders new takes from a catalogue of 922 sound designs: interface sounds, foley, ambience, game and film effects. If something is missing, it builds the sound from public-domain recordings, and it can listen to any sound file and describe it. It runs on your own computer's CPU as a CLI, a Python package, an MCP server and a Claude Code plugin, and every sound it makes is free to use. Install with `npx skills add Leonxlnx/earshot` and `pip install "earshot @ git+https://github.com/Leonxlnx/earshot"`.
+
+---
+
 # earshot
 
 earshot makes sound effects for a coding agent, which cannot hear them. The agent asks in words; earshot answers from
